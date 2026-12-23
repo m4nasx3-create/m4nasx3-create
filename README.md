@@ -19,7 +19,7 @@ I have a B.Tech in Computer Science Engineering from SRM Institute of Science an
 ## Skills
 
 - **Business analysis:** BRD, RTM, acceptance criteria, stakeholder analysis, BPMN process maps, risk analysis
-- **Data:** SQL, PostgreSQL, Excel
+- **Data:** SQL, PostgreSQL, Excel, Python
 - **Automation & Workflows:** N8N 
 - **Dashboards:** Looker Studio, Power BI
 
